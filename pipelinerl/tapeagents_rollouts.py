@@ -3,12 +3,19 @@ import time
 
 import aiohttp
 from omegaconf import DictConfig
-from tapeagents.agent import Agent, LLMEvent, LLMStream
-from tapeagents.core import Prompt, StopStep
-from tapeagents.dialog_tape import DialogTape, UserStep
-from tapeagents.environment import Environment
-from tapeagents.llms.trainable import TrainableLLM
-from tapeagents.orchestrator import get_agent_and_env_from_config, main_loop
+from pipelinerl.tapeagents import (
+    Agent,
+    DialogTape,
+    Environment,
+    LLMEvent,
+    LLMStream,
+    Prompt,
+    StopStep,
+    TrainableLLM,
+    UserStep,
+    get_agent_and_env_from_config,
+    main_loop,
+)
 
 from pipelinerl.async_llm import llm_async_generate
 from pipelinerl.math.rollouts import RolloutResult

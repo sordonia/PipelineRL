@@ -6,10 +6,16 @@ from omegaconf import DictConfig
 
 from pipelinerl.async_llm import make_training_text
 from pipelinerl.rollouts import RolloutResult
-from tapeagents.core import Prompt, Tape, Observation, AgentStep 
-from tapeagents.llms import LLMStream
-from tapeagents.llms.trainable import TrainableLLM
-from tapeagents.agent import Node, Agent
+from pipelinerl.tapeagents import (
+    Agent,
+    AgentStep,
+    LLMStream,
+    Node,
+    Observation,
+    Prompt,
+    Tape,
+    TrainableLLM,
+)
 
 class ProblemStep(Observation):
     kind: Literal["problem"] = "problem"

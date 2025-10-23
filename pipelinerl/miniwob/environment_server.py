@@ -1,6 +1,7 @@
 import os
-from tapeagents.remote_environment import EnvironmentServer
 from omegaconf import OmegaConf
+
+from pipelinerl.tapeagents import EnvironmentServer
 
 
 class WebEnvironmentServer:
@@ -36,4 +37,3 @@ class WebEnvironmentServer:
             "headless": self.headless,
             "observation_format": self.observation_format,
         }))
-

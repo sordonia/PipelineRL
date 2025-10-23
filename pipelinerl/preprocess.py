@@ -30,7 +30,7 @@ datasets.disable_caching()
 from datasets.arrow_dataset import Dataset
 from datasets.fingerprint import Hasher
 from omegaconf import DictConfig
-from tapeagents.llms import TrainableLLM
+from pipelinerl.tapeagents import TrainableLLM
 
 from pipelinerl.finetune.checkpoints import (
     load_tokenizer,
@@ -663,4 +663,3 @@ def run_preprocessing_loop(
                     if worker.is_alive():
                         worker.terminate()
                         worker.join(timeout=1.0)
-

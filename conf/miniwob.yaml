@@ -54,7 +54,7 @@ preprocess:
 # AGENT CONFIGURATION
 agent_max_loops: 10  # max number of agent - environment interactions for each task
 agent:
-  _target_: tapeagents.agent.Agent
+  _target_: pipelinerl.tapeagents.Agent
   name : web_agent
   max_iterations: 4  # max number of iterations (make_prompt + llm? + generate_steps) for each loop
   store_llm_calls: true

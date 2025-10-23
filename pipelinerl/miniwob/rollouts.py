@@ -11,13 +11,18 @@ from omegaconf import DictConfig
 from pipelinerl.async_llm import llm_async_generate, make_training_text
 from pipelinerl.rollouts import RolloutResult
 from pipelinerl.world import Job
-from tapeagents.agent import Agent, DEFAULT
-from tapeagents.core import LLMOutputParsingFailureAction, Observation, LLMCall
-from tapeagents.llms.trainable import TrainableLLM
-from tapeagents.remote_environment import AsyncRemoteEnvironment
-from tapeagents.tools.simple_browser import PageObservation
-from tapeagents.orchestrator import async_execute_agent
-from tapeagents.io import save_json_tape
+from pipelinerl.tapeagents import (
+    Agent,
+    AsyncRemoteEnvironment,
+    DEFAULT,
+    LLMCall,
+    LLMOutputParsingFailureAction,
+    Observation,
+    PageObservation,
+    TrainableLLM,
+    async_execute_agent,
+    save_json_tape,
+)
 from examples.rl_webagent.steps import WebTape
 
 
@@ -149,4 +154,3 @@ async def generate_miniwob_rollout(
         prompt_tokens=prompt_tokens,
         output_tokens=output_tokens,
     )
-

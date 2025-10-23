@@ -16,8 +16,7 @@ from transformers import PreTrainedTokenizer
 from collections import defaultdict
 
 from pipelinerl.world import Job
-from tapeagents.llms import LLMOutput
-from tapeagents.core import Prompt
+from pipelinerl.tapeagents import LLMOutput, Prompt
 
 import wandb
 from wandb.sdk import wandb_run

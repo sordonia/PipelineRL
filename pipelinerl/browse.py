@@ -2,8 +2,7 @@ import os
 from pathlib import Path
 import sys
 
-from tapeagents.renderers.camera_ready_renderer import CameraReadyRenderer
-from tapeagents.tape_browser import TapeBrowser
+from pipelinerl.tapeagents import CameraReadyRenderer, TapeBrowser
 from pipelinerl.cot_math_agent import RLMathTape
 
 # comment this code out if loading the prompt and completions takes too long for you
